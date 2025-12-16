@@ -1,0 +1,4 @@
+_svd: ../svd/stm32mp25_cm33.svd
+
+_modify:
+  name: STM32MP25CM33

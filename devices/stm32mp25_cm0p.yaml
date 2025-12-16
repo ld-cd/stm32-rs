@@ -1,0 +1,4 @@
+_svd: ../svd/stm32mp25_cm0p.svd
+
+_modify:
+  name: STM32MP257CM0P

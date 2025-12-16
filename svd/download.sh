@@ -18,6 +18,7 @@ declare -a arr=(
     "stm32l4plus-svd"
     "stm32l5-svd"
     "stm32mp1-svd"
+    "stm32mp2-svd"
     "stm32u0-svd"
     "stm32u5_svd"
     "stm32wb_svd"

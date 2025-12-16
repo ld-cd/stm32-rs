@@ -776,6 +776,25 @@ stm32mp1:
     members:
       - STM32MP153
 
+stm32mp2:
+  stm32mp25:
+    url: https://www.st.com/en/microcontrollers-microprocessors/stm32mp2-series/documentation.html
+    rm: RM0457
+    rm_title: STM32MP23/25
+    rm_url: https://www.st.com/resource/en/reference_manual/rm0457-stm32mp2325xx-advanced-armbased-3264bit-mpus-stmicroelectronics.pdf
+    members:
+      - STM32MP25CA35
+      - STM32MP25CM33
+      - STM32MP25CM0P
+  stm32mp23:
+    url: https://www.st.com/en/microcontrollers-microprocessors/stm32mp2-series/documentation.html
+    rm: RM0457
+    rm_title: STM32MP23/25
+    rm_url: https://www.st.com/resource/en/reference_manual/rm0457-stm32mp2325xx-advanced-armbased-3264bit-mpus-stmicroelectronics.pdf
+    members:
+      - STM32MP23CA35
+      - STM32MP23CM33
+
 stm32n6:
   stm32n6x5:
     url: https://www.st.com/en/microcontrollers-microprocessors/stm32n6x5.html

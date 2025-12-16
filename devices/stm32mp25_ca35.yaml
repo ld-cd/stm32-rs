@@ -1,0 +1,4 @@
+_svd: ../svd/stm32mp25_ca35.svd
+
+_modify:
+  name: STM32MP25CA35
